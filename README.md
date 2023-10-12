@@ -1,4 +1,13 @@
-### Hi there 👋
+### Hey there, I'm Tyler! 👋
+
+<div>
+  <a href="https://github.com/tylerwarner33">
+    <img src="https://github-readme-stats.vercel.app/api?username=tylerwarner33&show_icons=true&theme=dark"
+      alt="tylerwarner33's GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tylerwarner33&theme=dark&langs_count=8"
+      alt="tylerwarner33's GitHub Top Languages" />
+  </a>
+</div>
 
 <!--
 **tylerwarner33/tylerwarner33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
