@@ -1,5 +1,7 @@
 ### Hey there, I'm Tyler! 👋
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=tylerwarner33&label=Profile%20views&color=0e75b6&style=flat" alt="Tyler Warner" /> </p>
+
 <div>
   <a href="https://github.com/tylerwarner33">
     <img src="https://github-readme-stats.vercel.app/api?username=tylerwarner33&show_icons=true&theme=dark"
