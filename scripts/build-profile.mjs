@@ -384,7 +384,10 @@ async function main() {
 		const base = `assets/sections/${section.id}`;
 		write(`${base}-dark.svg`, sectionHeading(number, section.title, section.text, dark));
 		write(`${base}-light.svg`, sectionHeading(number, section.title, section.text, light));
-		lines.push("", "<br>", "", `<a name="${section.id}"></a>`, themed(base, `${number} ${section.title}`));
+		// The anchor is in its own paragraph above the spacing. On the same line as the heading image,
+		// it sits at the bottom of the image, and a menu link then scrolls past the title. The spacing
+		// above the heading (2 lines, 64 px) keeps the title clear of the 48 px sticky bar of the GitHub profile page.
+		lines.push("", `<a name="${section.id}"></a>`, "", "<br>", "<br>", "", themed(base, `${number} ${section.title}`));
 
 		if (section.contributions) {
 			const byRepo = new Map();
