@@ -111,5 +111,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/speaking-autodesk-university-dark.svg?v=9e119ef9"><img src="assets/sections/speaking-autodesk-university-light.svg?v=30330f81" alt="Autodesk University" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/cards/autodesk-university-2026-MFG1493.svg?v=019c62d2" alt="AU 2026 - MFG1493: Engineering Copilot: real AI workflows for Vault, BOMs, and manufacturing data." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/cards/autodesk-university-2026-MFG1493.svg?v=3226a5e8" alt="AU 2026 - MFG1493: Engineering Copilot: real AI workflows for Vault, BOMs, and manufacturing data." width="49%"></a>
 </p>
