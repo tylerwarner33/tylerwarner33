@@ -3,8 +3,8 @@
   "name": "Tyler Warner",
   "role": "Software developer / Autodesk ecosystem",
   "tagline": "I write software for manufacturing: Autodesk Inventor, Vault, and Platform Services, with AI in the loop.",
+  "site": "https://tylerwarner.dev/",
   "links": [
-    { "label": "tylerwarner.dev", "url": "https://tylerwarner.dev/" },
     { "label": "Blog", "url": "https://tylerwarner.dev/posts" }
   ],
   "sections": [
@@ -24,13 +24,6 @@
           "repos": [
             { "name": "autodesk-agent-skills", "tags": ["Inventor", "APS"] },
             { "name": "agent-skills" }
-          ]
-        },
-        {
-          "title": "Tools and SDKs",
-          "repos": [
-            { "name": "claude-usage", "description": "A local dashboard and CLI that show Claude Code token usage and estimated API cost, by model, day, project, and session." },
-            { "name": "typesafe-sdk-csharp", "description": "An unofficial C# client for the TypeSafe API, a fast decision model for agent loops." }
           ]
         }
       ]

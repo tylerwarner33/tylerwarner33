@@ -272,29 +272,23 @@ function groupHeading(title, count, colors) {
 	return svg(width, 28, body, title);
 }
 
-// A button, like the call-to-action links of the site.
-function button(label, solid) {
-	const size = 13;
-	const width = Math.round(textWidth(label, size, mono) + 34);
-	const body = solid
-		? `<rect width="${width}" height="40" fill="${accent}"/>` + text(17, 25, label, { size, family: mono, weight: 600, fill: dark.bg })
-		: `<rect x="0.5" y="0.5" width="${width - 1}" height="39" fill="${dark.bg}" stroke="${dark.line}"/>` + text(17, 25, label, { size, family: mono, fill: dark.text });
-	return svg(width, 40, body, label);
-}
-
 // GitHub shows a text link in its own blue, with no way to change it. So each link on the page
 // is an image in the design system: a menu tab, a link chip, or a label with no link.
 
-// A tab of the section menu: the number in the accent color, then the title.
-function navTab(number, title) {
+// A tab of the menu: the number in the accent color, then the title.
+// A button that opens another page (external) has no number, and ends with an arrow, like the link chips.
+function navTab(number, title, external = false) {
 	const size = 11;
 	const spacing = 1.2;
-	const numberWidth = textWidth(number, size, mono, spacing);
-	const width = Math.round(14 + numberWidth + 8 + textWidth(title, size, mono, spacing) + 14);
-	const body = `<rect x="0.5" y="0.5" width="${width - 1}" height="31" rx="4" fill="${dark.bg}" stroke="${dark.line}"/>`
-		+ text(14, 20, number, { size, family: mono, fill: accent, spacing })
+	const numberWidth = number ? textWidth(number, size, mono, spacing) : -8;
+	const titleWidth = textWidth(title, size, mono, spacing);
+	const arrowWidth = external ? 16 : 0;
+	const width = Math.round(14 + numberWidth + 8 + titleWidth + arrowWidth + 14);
+	let body = `<rect x="0.5" y="0.5" width="${width - 1}" height="31" rx="4" fill="${dark.bg}" stroke="${dark.line}"/>`
+		+ (number ? text(14, 20, number, { size, family: mono, fill: accent, spacing }) : "")
 		+ text(14 + numberWidth + 8, 20, title, { size, family: mono, fill: dark.text, spacing, upper: true });
-	return svg(width, 32, body, `${number} ${title}`);
+	if (external) body += text(width - 14, 20, "↗", { size, family: mono, fill: accent, anchor: "end" });
+	return svg(width, 32, body, number ? `${number} ${title}` : title);
 }
 
 // A small link, like a tag of a card, with an arrow that shows it opens a page.
@@ -357,7 +351,7 @@ async function main() {
 		["Merged upstream PRs", String(merged)],
 	];
 	write("assets/banner.svg", banner(profile, stats, recent));
-	for (const link of profile.links) write(`assets/buttons/${slug(link.label)}.svg`, button(link.label, link.solid));
+	for (const link of profile.links) write(`assets/nav/link-${slug(link.label)}.svg`, navTab("", link.label, true));
 
 	const allSections = [...profile.sections];
 	const contributionIndex = allSections.findIndex((section) => section.id === "speaking");
@@ -368,13 +362,11 @@ async function main() {
 	const lines = [
 		"<!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->",
 		"",
-		`<a href="${profile.links[0].url}"><img src="assets/banner.svg" alt="${escape(`${profile.name} - ${profile.role}`)}" width="100%"></a>`,
+		`<a href="${profile.site}"><img src="assets/banner.svg" alt="${escape(`${profile.name} - ${profile.role}`)}" width="100%"></a>`,
 		"",
+		// One menu row: the buttons to other pages first (ex. Blog), then the section tabs.
 		"<p>",
-		...profile.links.map((link) => `<a href="${link.url}"><img src="assets/buttons/${slug(link.label)}.svg" alt="${escape(link.label)}" height="40"></a>`),
-		"</p>",
-		"",
-		"<p>",
+		...profile.links.map((link) => `<a href="${link.url}"><img src="assets/nav/link-${slug(link.label)}.svg" alt="${escape(link.label)}" height="32"></a>`),
 		...allSections.map((section, index) => `<a href="#${section.id}"><img src="assets/nav/${section.id}.svg" alt="${escape(`${String(index + 1).padStart(2, "0")} ${section.title}`)}" height="32"></a>`),
 		"</p>",
 	];
