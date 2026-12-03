@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=bcc33971" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=63db7041" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -111,5 +111,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/speaking-autodesk-university-dark.svg?v=9e119ef9"><img src="assets/sections/speaking-autodesk-university-light.svg?v=30330f81" alt="Autodesk University" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/cards/autodesk-university-2026-MFG1493.svg?v=3226a5e8" alt="AU 2026 - MFG1493: Engineering Copilot: real AI workflows for Vault, BOMs, and manufacturing data." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/cards/autodesk-university-2026-MFG1493.svg?v=4c3743f7" alt="AU 2026 - MFG1493: Engineering Copilot: real AI workflows for Vault, BOMs, and manufacturing data." width="49%"></a>
 </p>

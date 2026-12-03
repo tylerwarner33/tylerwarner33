@@ -1,6 +1,17 @@
 {
 	"repos": [
 		{
+			"name": "autodesk-university-2026-MFG1493",
+			"fullName": "tylerwarner33/autodesk-university-2026-MFG1493",
+			"url": "https://github.com/tylerwarner33/autodesk-university-2026-MFG1493",
+			"description": "Autodesk University 2026 - Class MFG1493 Materials",
+			"language": "",
+			"stars": 1,
+			"pushedAt": "2026-12-03T20:08:54Z",
+			"fork": false,
+			"archived": false
+		},
+		{
 			"name": "autodesk-vault-data-openapi",
 			"fullName": "tylerwarner33/autodesk-vault-data-openapi",
 			"url": "https://github.com/tylerwarner33/autodesk-vault-data-openapi",
@@ -108,17 +119,6 @@
 			"stars": 0,
 			"pushedAt": "2026-11-16T06:47:17Z",
 			"fork": true,
-			"archived": false
-		},
-		{
-			"name": "autodesk-university-2026-MFG1493",
-			"fullName": "tylerwarner33/autodesk-university-2026-MFG1493",
-			"url": "https://github.com/tylerwarner33/autodesk-university-2026-MFG1493",
-			"description": "Autodesk University 2026 - Class MFG1493 Materials",
-			"language": "",
-			"stars": 1,
-			"pushedAt": "2026-10-08T11:06:00Z",
-			"fork": false,
 			"archived": false
 		},
 		{
