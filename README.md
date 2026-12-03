@@ -15,9 +15,11 @@
 <a href="#speaking"><img src="assets/nav/speaking.svg" alt="05 Speaking" height="32"></a>
 </p>
 
+<a name="ai"></a>
+
+<br>
 <br>
 
-<a name="ai"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-dark.svg"><img src="assets/sections/ai-light.svg" alt="01 AI" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-mcp-servers-dark.svg"><img src="assets/sections/ai-mcp-servers-light.svg" alt="MCP servers" width="100%"></picture>
@@ -40,9 +42,11 @@
 <a href="https://github.com/tylerwarner33/typesafe-sdk-csharp"><img src="assets/cards/typesafe-sdk-csharp.svg" alt="typesafe-sdk-csharp: An unofficial C# client for the TypeSafe API, a fast decision model for agent loops." width="49%"></a>
 </p>
 
+<a name="inventor"></a>
+
+<br>
 <br>
 
-<a name="inventor"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/inventor-dark.svg"><img src="assets/sections/inventor-light.svg" alt="02 Autodesk Inventor" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/inventor-add-in-development-dark.svg"><img src="assets/sections/inventor-add-in-development-light.svg" alt="Add-in development" width="100%"></picture>
@@ -64,9 +68,11 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/inventor-also-dark.svg"><img src="assets/links/inventor-also-light.svg" alt="Also in this area" height="24"></picture> <a href="https://github.com/tylerwarner33/autodesk-inventor-mcp"><img src="assets/links/repo-autodesk-inventor-mcp.svg" alt="autodesk-inventor-mcp" height="24"></a> <a href="https://github.com/tylerwarner33/autodesk-agent-skills"><img src="assets/links/repo-autodesk-agent-skills.svg" alt="autodesk-agent-skills" height="24"></a></p>
 
+<a name="vault"></a>
+
+<br>
 <br>
 
-<a name="vault"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-dark.svg"><img src="assets/sections/vault-light.svg" alt="03 Autodesk Vault" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-vault-data-api-dark.svg"><img src="assets/sections/vault-vault-data-api-light.svg" alt="Vault Data API" width="100%"></picture>
@@ -84,9 +90,11 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/vault-also-dark.svg"><img src="assets/links/vault-also-light.svg" alt="Also in this area" height="24"></picture> <a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/links/repo-autodesk-university-2026-MFG1493.svg" alt="autodesk-university-2026-MFG1493" height="24"></a></p>
 
+<a name="open-source"></a>
+
+<br>
 <br>
 
-<a name="open-source"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/open-source-dark.svg"><img src="assets/sections/open-source-light.svg" alt="04 Open Source Contributions" width="100%"></picture>
 
 <p>
@@ -104,9 +112,11 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/open-source-label-dark.svg"><img src="assets/links/open-source-label-light.svg" alt="30 merged across 8 projects" height="24"></picture> <a href="https://github.com/pulls?q=is%3Apr%20author%3Atylerwarner33%20-user%3Atylerwarner33"><img src="assets/links/all-pull-requests.svg" alt="All pull requests" height="24"></a></p>
 
+<a name="speaking"></a>
+
+<br>
 <br>
 
-<a name="speaking"></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/speaking-dark.svg"><img src="assets/sections/speaking-light.svg" alt="05 Speaking" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/speaking-autodesk-university-dark.svg"><img src="assets/sections/speaking-autodesk-university-light.svg" alt="Autodesk University" width="100%"></picture>
