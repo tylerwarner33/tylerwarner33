@@ -62,7 +62,11 @@ async function loadGitHubData(profile) {
 	const cachePath = join(root, "data", "github.json");
 	if (offline) return JSON.parse(await readFile(cachePath, "utf8"));
 	try {
-		const repos = (await gitHub(`/users/${profile.user}/repos?type=owner&per_page=100&sort=pushed`)).map(pickRepo);
+		// Leave out this repository. Each build pushes to it, so its push date would change on each run,
+		// and the daily workflow would then make a commit each day with no real change.
+		const repos = (await gitHub(`/users/${profile.user}/repos?type=owner&per_page=100&sort=pushed`))
+			.filter((repo) => repo.name !== profile.user)
+			.map(pickRepo);
 		const search = await gitHub(`/search/issues?per_page=100&q=${encodeURIComponent(`author:${profile.user} type:pr -user:${profile.user}`)}`);
 		const pulls = search.items.map((item) => ({
 			repo: item.repository_url.replace("https://api.github.com/repos/", ""),
