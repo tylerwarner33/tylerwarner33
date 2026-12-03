@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=8f72aa94" alt="Tyler Warner - Software developer / Autodesk ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=bcc33971" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -16,7 +16,7 @@
 <br>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-dark.svg?v=1b28798e"><img src="assets/sections/ai-light.svg?v=2ba35d69" alt="01 AI" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-dark.svg?v=329b0082"><img src="assets/sections/ai-light.svg?v=f0d5399d" alt="01 AI" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-mcp-servers-dark.svg?v=8f9a90cc"><img src="assets/sections/ai-mcp-servers-light.svg?v=1145d05a" alt="MCP servers" width="100%"></picture>
 
