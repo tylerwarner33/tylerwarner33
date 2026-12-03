@@ -1,0 +1,109 @@
+{
+  "user": "tylerwarner33",
+  "name": "Tyler Warner",
+  "role": "Software developer / Autodesk ecosystem",
+  "tagline": "I write software for manufacturing: Autodesk Inventor, Vault, and Platform Services, with AI in the loop.",
+  "links": [
+    { "label": "Read the blog", "url": "https://tylerwarner.dev/posts", "solid": true },
+    { "label": "tylerwarner.dev", "url": "https://tylerwarner.dev/" }
+  ],
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI",
+      "text": "AI agents, MCP servers, and skills that operate CAD and PDM systems safely.",
+      "groups": [
+        {
+          "title": "MCP servers",
+          "repos": [
+            { "name": "autodesk-inventor-mcp", "tags": ["Inventor"] }
+          ]
+        },
+        {
+          "title": "Agent skills",
+          "repos": [
+            { "name": "autodesk-agent-skills", "tags": ["Inventor", "APS"] },
+            { "name": "agent-skills" }
+          ]
+        },
+        {
+          "title": "Tools and SDKs",
+          "repos": [
+            { "name": "claude-usage", "description": "A local dashboard and CLI that show Claude Code token usage and estimated API cost, by model, day, project, and session." },
+            { "name": "typesafe-sdk-csharp", "description": "An unofficial C# client for the TypeSafe API, a fast decision model for agent loops." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inventor",
+      "title": "Autodesk Inventor",
+      "text": ".NET add-ins, project templates, and API packages for Autodesk Inventor.",
+      "groups": [
+        {
+          "title": "Add-in development",
+          "repos": [
+            { "name": "autodesk-inventor-api" },
+            { "name": "autodesk-inventor-templates" },
+            { "name": "autodesk-inventor-addin-manager" }
+          ]
+        },
+        {
+          "title": "Dependency isolation",
+          "repos": [
+            { "name": "autodesk-inventor-assembly-load-context", "description": "Sample add-in that uses .NET AssemblyLoadContext to run with its own dependency versions, with no conflict with the assemblies of Inventor." },
+            { "name": "autodesk-inventor-assembly-load-context-fody", "description": "Sample add-in that uses the Isolator.Fody NuGet package to isolate its AssemblyLoadContext from the assemblies of Inventor." }
+          ]
+        }
+      ],
+      "also": ["autodesk-inventor-mcp", "autodesk-agent-skills"]
+    },
+    {
+      "id": "vault",
+      "title": "Autodesk Vault",
+      "text": "Vault add-ins and the cloud Vault Data API on Autodesk Platform Services.",
+      "groups": [
+        {
+          "title": "Vault Data API",
+          "repos": [
+            { "name": "autodesk-vault-data-openapi", "tags": ["APS"] }
+          ]
+        },
+        {
+          "title": "Dependency isolation",
+          "repos": [
+            { "name": "autodesk-vault-assembly-load-context", "description": "Sample add-in that uses .NET AssemblyLoadContext to run with its own dependency versions, with no conflict with the assemblies of Vault." },
+            { "name": "autodesk-vault-assembly-load-context-fody", "description": "Sample add-in that uses the Isolator.Fody NuGet package to isolate its AssemblyLoadContext from the assemblies of Vault." }
+          ]
+        }
+      ],
+      "also": ["autodesk-university-2026-MFG1493"]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "text": "Class materials from Autodesk University and other events.",
+      "groups": [
+        {
+          "title": "Autodesk University",
+          "repos": [
+            {
+              "name": "autodesk-university-2026-MFG1493",
+              "title": "AU 2026 - MFG1493",
+              "eyebrow": "Class materials",
+              "description": "Engineering Copilot: real AI workflows for Vault, BOMs, and manufacturing data.",
+              "tags": ["AI", "Vault"]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contributions": {
+    "id": "open-source",
+    "title": "Open Source Contributions",
+    "text": "Pull requests to the Autodesk SDKs and samples that I use. The list updates each day.",
+    "limit": 6,
+    "exclude": []
+  }
+}
