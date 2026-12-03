@@ -3,8 +3,8 @@
 <a href="https://tylerwarner.dev/"><img src="assets/banner.svg" alt="Tyler Warner - Software developer / Autodesk ecosystem" width="100%"></a>
 
 <p>
-<a href="https://tylerwarner.dev/posts"><img src="assets/buttons/read-the-blog.svg" alt="Read the blog" height="40"></a>
 <a href="https://tylerwarner.dev/"><img src="assets/buttons/tylerwarner-dev.svg" alt="tylerwarner.dev" height="40"></a>
+<a href="https://tylerwarner.dev/posts"><img src="assets/buttons/blog.svg" alt="Blog" height="40"></a>
 </p>
 
 <p>
