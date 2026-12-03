@@ -368,7 +368,7 @@ async function main() {
 	const lines = [
 		"<!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->",
 		"",
-		`<a href="${profile.links[profile.links.length - 1].url}"><img src="assets/banner.svg" alt="${escape(`${profile.name} - ${profile.role}`)}" width="100%"></a>`,
+		`<a href="${profile.links[0].url}"><img src="assets/banner.svg" alt="${escape(`${profile.name} - ${profile.role}`)}" width="100%"></a>`,
 		"",
 		"<p>",
 		...profile.links.map((link) => `<a href="${link.url}"><img src="assets/buttons/${slug(link.label)}.svg" alt="${escape(link.label)}" height="40"></a>`),
