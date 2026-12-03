@@ -1,0 +1,720 @@
+{
+	"repos": [
+		{
+			"name": "autodesk-vault-data-openapi",
+			"fullName": "tylerwarner33/autodesk-vault-data-openapi",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-data-openapi",
+			"description": "OpenAPI Specification (OAS) for Autodesk Vault Data API.",
+			"language": "C#",
+			"stars": 4,
+			"pushedAt": "2026-12-03T15:33:35Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-api",
+			"fullName": "tylerwarner33/autodesk-inventor-api",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-api",
+			"description": "Multi-version NuGet packages for the Autodesk Inventor and iLogic API reference assemblies.",
+			"language": "PowerShell",
+			"stars": 1,
+			"pushedAt": "2026-12-03T12:57:54Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "forge-api-dotnet-core",
+			"fullName": "tylerwarner33/forge-api-dotnet-core",
+			"url": "https://github.com/tylerwarner33/forge-api-dotnet-core",
+			"description": "Forge Core .NET SDK: Provides shared .NET features used by other SDKs",
+			"language": "",
+			"stars": 0,
+			"pushedAt": "2026-12-02T17:14:24Z",
+			"fork": true,
+			"archived": false
+		},
+		{
+			"name": "forge-api-dotnet-design.automation",
+			"fullName": "tylerwarner33/forge-api-dotnet-design.automation",
+			"url": "https://github.com/tylerwarner33/forge-api-dotnet-design.automation",
+			"description": "Forge Design Automation .NET SDK: Provides .NET SDK to help you easily integrate Forge Design Automation v3 REST APIs into the application",
+			"language": "C#",
+			"stars": 0,
+			"pushedAt": "2026-12-02T16:41:21Z",
+			"fork": true,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-mcp",
+			"fullName": "tylerwarner33/autodesk-inventor-mcp",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-mcp",
+			"description": "Stdio MCP server implementation for Autodesk Inventor API.",
+			"language": "C#",
+			"stars": 3,
+			"pushedAt": "2026-11-30T14:16:04Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "aps-sdk-net",
+			"fullName": "tylerwarner33/aps-sdk-net",
+			"url": "https://github.com/tylerwarner33/aps-sdk-net",
+			"description": "The official APS SDK for .NET.",
+			"language": "C#",
+			"stars": 0,
+			"pushedAt": "2026-11-30T12:19:52Z",
+			"fork": true,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-templates",
+			"fullName": "tylerwarner33/autodesk-inventor-templates",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-templates",
+			"description": "Multi-version Autodesk Inventor add-in Visual Studio project templates.",
+			"language": "Visual Basic .NET",
+			"stars": 4,
+			"pushedAt": "2026-11-25T21:26:26Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-agent-skills",
+			"fullName": "tylerwarner33/autodesk-agent-skills",
+			"url": "https://github.com/tylerwarner33/autodesk-agent-skills",
+			"description": "Agent skills marketplace for Autodesk development.",
+			"language": "PowerShell",
+			"stars": 1,
+			"pushedAt": "2026-11-24T14:51:24Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-addin-manager",
+			"fullName": "tylerwarner33/autodesk-inventor-addin-manager",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-addin-manager",
+			"description": "Unofficial Autodesk Inventor add-in manager used for developing add-ins without restarting Inventor.",
+			"language": "C#",
+			"stars": 1,
+			"pushedAt": "2026-11-23T15:25:40Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "csharp-sdk",
+			"fullName": "tylerwarner33/csharp-sdk",
+			"url": "https://github.com/tylerwarner33/csharp-sdk",
+			"description": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+			"language": "",
+			"stars": 0,
+			"pushedAt": "2026-11-16T06:47:17Z",
+			"fork": true,
+			"archived": false
+		},
+		{
+			"name": "claude-model-router",
+			"fullName": "tylerwarner33/claude-model-router",
+			"url": "https://github.com/tylerwarner33/claude-model-router",
+			"description": "",
+			"language": "",
+			"stars": 0,
+			"pushedAt": "2026-10-27T10:44:43Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-university-2026-MFG1493",
+			"fullName": "tylerwarner33/autodesk-university-2026-MFG1493",
+			"url": "https://github.com/tylerwarner33/autodesk-university-2026-MFG1493",
+			"description": "Autodesk University 2026 - Class MFG1493 Materials",
+			"language": "",
+			"stars": 1,
+			"pushedAt": "2026-10-08T11:06:00Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "claude-usage",
+			"fullName": "tylerwarner33/claude-usage",
+			"url": "https://github.com/tylerwarner33/claude-usage",
+			"description": "",
+			"language": "C#",
+			"stars": 1,
+			"pushedAt": "2026-10-07T21:11:23Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "agent-skills",
+			"fullName": "tylerwarner33/agent-skills",
+			"url": "https://github.com/tylerwarner33/agent-skills",
+			"description": "Skills for AI coding agents.",
+			"language": "Python",
+			"stars": 1,
+			"pushedAt": "2026-10-06T15:13:59Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "typesafe-sdk-csharp",
+			"fullName": "tylerwarner33/typesafe-sdk-csharp",
+			"url": "https://github.com/tylerwarner33/typesafe-sdk-csharp",
+			"description": "An unofficial CSharp library for the TypeSafe API.",
+			"language": "C#",
+			"stars": 1,
+			"pushedAt": "2026-10-01T19:42:59Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-assembly-load-context",
+			"fullName": "tylerwarner33/autodesk-inventor-assembly-load-context",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-assembly-load-context",
+			"description": "Sample Inventor add-in that uses .NET AssemblyLoadContext to run with its own dependency versions, avoiding conflicts with assemblies bundled in Autodesk Inventor.",
+			"language": "C#",
+			"stars": 3,
+			"pushedAt": "2026-05-08T10:30:53Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-assembly-load-context-fody",
+			"fullName": "tylerwarner33/autodesk-inventor-assembly-load-context-fody",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-assembly-load-context-fody",
+			"description": "Sample Inventor add-in that uses the 'Isolator.Fody' NuGet package, to isolate the add-in AssemblyLoadContext to run with its own dependency versions, avoiding conflicts with assemblies bundled in Autodesk Inventor.",
+			"language": "C#",
+			"stars": 1,
+			"pushedAt": "2026-02-03T12:34:33Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-vault-assembly-load-context-fody",
+			"fullName": "tylerwarner33/autodesk-vault-assembly-load-context-fody",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-assembly-load-context-fody",
+			"description": "Sample Vault add-in that uses the 'Isolator.Fody' NuGet package, to isolate the add-in AssemblyLoadContext to run with its own dependency versions, avoiding conflicts with assemblies bundled in Autodesk Vault.",
+			"language": "C#",
+			"stars": 1,
+			"pushedAt": "2026-01-21T23:19:05Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-vault-assembly-load-context",
+			"fullName": "tylerwarner33/autodesk-vault-assembly-load-context",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-assembly-load-context",
+			"description": "Sample Vault add-in that uses .NET AssemblyLoadContext to run with its own dependency versions, avoiding conflicts with assemblies bundled in Autodesk Vault.",
+			"language": "C#",
+			"stars": 3,
+			"pushedAt": "2026-01-16T11:38:43Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "aps-hubs-browser-dotnet",
+			"fullName": "tylerwarner33/aps-hubs-browser-dotnet",
+			"url": "https://github.com/tylerwarner33/aps-hubs-browser-dotnet",
+			"description": "Hubs Browser (.NET):Autodesk Platform Services application built by following the Hubs Browser tutorial from https://aps.autodesk.com/tutorials.",
+			"language": "",
+			"stars": 0,
+			"pushedAt": "2025-10-08T16:16:45Z",
+			"fork": true,
+			"archived": false
+		},
+		{
+			"name": "aps-simple-viewer-dotnet",
+			"fullName": "tylerwarner33/aps-simple-viewer-dotnet",
+			"url": "https://github.com/tylerwarner33/aps-simple-viewer-dotnet",
+			"description": "Simple Viewer (.NET):Basic application built by following the Simple Viewer tutorial from https://aps.autodesk.com/tutorials.",
+			"language": "",
+			"stars": 0,
+			"pushedAt": "2025-10-08T16:16:43Z",
+			"fork": true,
+			"archived": false
+		},
+		{
+			"name": "aps-pkce-desktop-app",
+			"fullName": "tylerwarner33/aps-pkce-desktop-app",
+			"url": "https://github.com/tylerwarner33/aps-pkce-desktop-app",
+			"description": "Sample to demonstrate a way to acquire a PKCE 3LO in a windows form app",
+			"language": "",
+			"stars": 0,
+			"pushedAt": "2025-08-25T10:05:30Z",
+			"fork": true,
+			"archived": false
+		}
+	],
+	"pulls": [
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Pack Core for signing instead of pushing it.",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/204",
+			"state": "open",
+			"createdAt": "2026-12-02T16:42:29Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-design.automation",
+			"title": "Stop ignoring the dotnet nuget push exit code.",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-design.automation/pull/118",
+			"state": "open",
+			"createdAt": "2026-11-30T12:15:16Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Stop ignoring the dotnet nuget push exit code.",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/203",
+			"state": "open",
+			"createdAt": "2026-11-30T12:15:13Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-design.automation",
+			"title": "Target .NET 10 only.",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-design.automation/pull/117",
+			"state": "open",
+			"createdAt": "2026-10-16T10:36:31Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Delete .github/workflows/main.yml",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/262",
+			"state": "open",
+			"createdAt": "2026-10-02T16:56:09Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Restore the SDK Manager 1.1.2 public API as 1.1.4.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/261",
+			"state": "open",
+			"createdAt": "2026-09-28T13:34:07Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Target .NET 10 only.",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/202",
+			"state": "open",
+			"createdAt": "2026-09-28T11:24:48Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Target .NET 10 only.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/260",
+			"state": "open",
+			"createdAt": "2026-09-28T11:01:57Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Fix `ObjectDisposedException` on repeated `GenerateJwtAssertion()` calls in Secure Service Account.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/259",
+			"state": "open",
+			"createdAt": "2026-08-12T15:40:19Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-design.automation",
+			"title": "Correct badging on README.md.",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-design.automation/pull/116",
+			"state": "closed",
+			"createdAt": "2026-08-03T11:31:25Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Removed redundant README.md from SDK Manager.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/254",
+			"state": "open",
+			"createdAt": "2026-05-11T10:39:25Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add ProtectBucketAsync() implementation & test to OSS client.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/253",
+			"state": "open",
+			"createdAt": "2026-05-08T11:20:29Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Corrected type declaration in Issues Sample & Test.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/249",
+			"state": "open",
+			"createdAt": "2026-05-01T11:34:05Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add NuGet package icon to APS SDK packages.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/248",
+			"state": "merged",
+			"createdAt": "2026-05-01T09:39:56Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-java",
+			"title": "Add webhook event & system enums for Tandem.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-java/pull/22",
+			"state": "closed",
+			"createdAt": "2026-02-12T11:23:11Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-node",
+			"title": "Add Tandem webhook enums.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-node/pull/168",
+			"state": "merged",
+			"createdAt": "2026-02-12T11:07:01Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add Tandem webhook enums.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/242",
+			"state": "closed",
+			"createdAt": "2026-02-12T10:55:35Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-node",
+			"title": "Add `project.templateId` property to ACC Project.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-node/pull/151",
+			"state": "merged",
+			"createdAt": "2025-11-27T12:13:46Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add `Project.TemplateId` property to ACC Project.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/231",
+			"state": "merged",
+			"createdAt": "2025-11-27T11:59:02Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-java",
+			"title": "Add 'PathInProject' property to 'ItemAttributes'.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-java/pull/9",
+			"state": "merged",
+			"createdAt": "2025-11-26T11:36:07Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Fix typos in CONTRIBUTING.md",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/229",
+			"state": "merged",
+			"createdAt": "2025-11-13T11:04:56Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Enhance badging for NuGet packages on README.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/228",
+			"state": "merged",
+			"createdAt": "2025-11-13T10:59:31Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Fix 'TestOss' to check 'ObjectKey' instead of 'ObjectId'",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/227",
+			"state": "merged",
+			"createdAt": "2025-11-06T12:17:30Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add Missing Namespace Declarations To SDK Manager.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/223",
+			"state": "merged",
+			"createdAt": "2025-11-04T11:00:54Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Correct Test 'RootNamespace' to 'Autodesk.Construction.AccountAdmin.Test'",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/219",
+			"state": "merged",
+			"createdAt": "2025-10-30T10:23:42Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-tutorials-website",
+			"title": "Add links to APS code samples, CodePen and Replit resources.",
+			"url": "https://github.com/autodesk-platform-services/aps-tutorials-website/pull/55",
+			"state": "merged",
+			"createdAt": "2025-10-08T21:50:30Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-node",
+			"title": "Add 'PathInProject' property to 'ItemAttributes' class.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-node/pull/142",
+			"state": "merged",
+			"createdAt": "2025-10-02T09:34:34Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add support for Secure Service Account API.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/210",
+			"state": "merged",
+			"createdAt": "2025-09-25T12:59:49Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add 'PathInProject' property to 'ItemAttributes' class.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/208",
+			"state": "closed",
+			"createdAt": "2025-09-15T20:33:36Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add .editorconfig file & include solution-level files within the solution.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/203",
+			"state": "merged",
+			"createdAt": "2025-09-03T01:28:26Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add xAdsMeta properties To OSS Object Upload Methods",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/202",
+			"state": "merged",
+			"createdAt": "2025-08-26T12:00:57Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-pkce-desktop-app",
+			"title": "Upgrade project to SDK-style & target framework to .NET 8.",
+			"url": "https://github.com/autodesk-platform-services/aps-pkce-desktop-app/pull/3",
+			"state": "closed",
+			"createdAt": "2025-08-25T09:55:17Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-pkce-desktop-app",
+			"title": "Add solution file & simplify properties.",
+			"url": "https://github.com/autodesk-platform-services/aps-pkce-desktop-app/pull/2",
+			"state": "closed",
+			"createdAt": "2025-08-25T09:33:52Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add ACC Issues webhook enums.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/195",
+			"state": "merged",
+			"createdAt": "2025-07-28T11:29:04Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Update 'SetHeader()' content header specifications & 'UploadSignedResourcesChunkAsync()' 'ContentRange' format.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/167",
+			"state": "merged",
+			"createdAt": "2025-06-03T13:23:39Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add User Projects api & test.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/154",
+			"state": "closed",
+			"createdAt": "2025-04-25T10:59:44Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Update tests to .NET 8. Centralize package management & target framework.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/117",
+			"state": "merged",
+			"createdAt": "2024-12-08T13:04:38Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add tests to OSS test class",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/116",
+			"state": "merged",
+			"createdAt": "2024-12-08T11:55:29Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Bump Autodesk.Forge.Core Version 4.0.0 To 4.1.1",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/115",
+			"state": "closed",
+			"createdAt": "2024-12-02T11:42:23Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Update nuget.config To Reference nuget.org",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/114",
+			"state": "merged",
+			"createdAt": "2024-11-29T14:19:12Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Update Badges In README.md",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/183",
+			"state": "merged",
+			"createdAt": "2024-11-21T15:17:25Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Update Badges In README.md",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/182",
+			"state": "merged",
+			"createdAt": "2024-11-21T15:03:27Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Update Microsoft.Extensions.Configuration.Json Version",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/181",
+			"state": "closed",
+			"createdAt": "2024-11-21T13:52:01Z"
+		},
+		{
+			"repo": "Autodesk-Forge/forge-api-dotnet-core",
+			"title": "Update Microsoft.Extensions.Configuration.Json Version",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core/pull/180",
+			"state": "merged",
+			"createdAt": "2024-11-21T13:49:40Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Update ItemPayloadIncludedRelationshipsStorageData TypeObject",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/109",
+			"state": "merged",
+			"createdAt": "2024-11-14T15:55:48Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Update item payload included relationships storage data type",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/101",
+			"state": "merged",
+			"createdAt": "2024-10-21T13:18:34Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Add Test Suite To Oss Client",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/63",
+			"state": "closed",
+			"createdAt": "2024-07-19T19:42:00Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Remove duplicate Data Management test.sln",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/41",
+			"state": "closed",
+			"createdAt": "2024-06-01T10:40:32Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-sdk-net",
+			"title": "Updated Nuget Package links in the README.",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net/pull/40",
+			"state": "merged",
+			"createdAt": "2024-06-01T10:25:22Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-tutorials-website",
+			"title": "Added viewer config with extensions to hubs browser tutorial",
+			"url": "https://github.com/autodesk-platform-services/aps-tutorials-website/pull/26",
+			"state": "merged",
+			"createdAt": "2023-10-18T12:38:52Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-hubs-browser-dotnet",
+			"title": "Update viewer.js",
+			"url": "https://github.com/autodesk-platform-services/aps-hubs-browser-dotnet/pull/1",
+			"state": "merged",
+			"createdAt": "2023-10-18T12:36:08Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-tutorials-website",
+			"title": "Remove file size limit on file upload to .NET Simple Viewer.",
+			"url": "https://github.com/autodesk-platform-services/aps-tutorials-website/pull/25",
+			"state": "merged",
+			"createdAt": "2023-10-09T17:04:27Z"
+		},
+		{
+			"repo": "autodesk-platform-services/aps-simple-viewer-dotnet",
+			"title": "Remove file size limit on file upload.",
+			"url": "https://github.com/autodesk-platform-services/aps-simple-viewer-dotnet/pull/3",
+			"state": "merged",
+			"createdAt": "2023-10-09T17:01:48Z"
+		}
+	],
+	"upstream": {
+		"Autodesk-Forge/forge-api-dotnet-core": {
+			"name": "forge-api-dotnet-core",
+			"fullName": "Autodesk-Forge/forge-api-dotnet-core",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-core",
+			"description": "Forge Core .NET SDK: Provides shared .NET features used by other SDKs",
+			"language": "C#",
+			"stars": 14,
+			"pushedAt": "2026-07-20T04:55:56Z",
+			"fork": false,
+			"archived": false
+		},
+		"Autodesk-Forge/forge-api-dotnet-design.automation": {
+			"name": "forge-api-dotnet-design.automation",
+			"fullName": "Autodesk-Forge/forge-api-dotnet-design.automation",
+			"url": "https://github.com/Autodesk-Forge/forge-api-dotnet-design.automation",
+			"description": "Forge Design Automation .NET SDK: Provides .NET SDK to help you easily integrate Forge Design Automation v3 REST APIs into the application",
+			"language": "C#",
+			"stars": 35,
+			"pushedAt": "2026-07-28T13:52:03Z",
+			"fork": false,
+			"archived": false
+		},
+		"autodesk-platform-services/aps-sdk-net": {
+			"name": "aps-sdk-net",
+			"fullName": "autodesk-platform-services/aps-sdk-net",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-net",
+			"description": "The official APS SDK for .NET.",
+			"language": "C#",
+			"stars": 39,
+			"pushedAt": "2026-07-13T09:41:51Z",
+			"fork": false,
+			"archived": false
+		},
+		"autodesk-platform-services/aps-sdk-java": {
+			"name": "aps-sdk-java",
+			"fullName": "autodesk-platform-services/aps-sdk-java",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-java",
+			"description": "The official APS SDK for Java [Beta]",
+			"language": "Java",
+			"stars": 0,
+			"pushedAt": "2026-06-04T07:59:50Z",
+			"fork": false,
+			"archived": false
+		},
+		"autodesk-platform-services/aps-sdk-node": {
+			"name": "aps-sdk-node",
+			"fullName": "autodesk-platform-services/aps-sdk-node",
+			"url": "https://github.com/autodesk-platform-services/aps-sdk-node",
+			"description": "The official APS SDK for Nodejs",
+			"language": "TypeScript",
+			"stars": 41,
+			"pushedAt": "2026-05-07T07:55:33Z",
+			"fork": false,
+			"archived": false
+		},
+		"autodesk-platform-services/aps-tutorials-website": {
+			"name": "aps-tutorials-website",
+			"fullName": "autodesk-platform-services/aps-tutorials-website",
+			"url": "https://github.com/autodesk-platform-services/aps-tutorials-website",
+			"description": "APS Tutorials: Docusaurus project for the APS Tutorials Website.",
+			"language": "JavaScript",
+			"stars": 6,
+			"pushedAt": "2026-10-14T08:07:59Z",
+			"fork": false,
+			"archived": false
+		},
+		"autodesk-platform-services/aps-pkce-desktop-app": {
+			"name": "aps-pkce-desktop-app",
+			"fullName": "autodesk-platform-services/aps-pkce-desktop-app",
+			"url": "https://github.com/autodesk-platform-services/aps-pkce-desktop-app",
+			"description": "Sample to demonstrate a way to acquire a PKCE 3LO in a windows form app",
+			"language": "C#",
+			"stars": 4,
+			"pushedAt": "2026-11-02T13:06:59Z",
+			"fork": false,
+			"archived": true
+		},
+		"autodesk-platform-services/aps-hubs-browser-dotnet": {
+			"name": "aps-hubs-browser-dotnet",
+			"fullName": "autodesk-platform-services/aps-hubs-browser-dotnet",
+			"url": "https://github.com/autodesk-platform-services/aps-hubs-browser-dotnet",
+			"description": "Hubs Browser (.NET):Autodesk Platform Services application built by following the Hubs Browser tutorial from https://aps.autodesk.com/tutorials.",
+			"language": "C#",
+			"stars": 6,
+			"pushedAt": "2025-10-01T12:36:03Z",
+			"fork": false,
+			"archived": false
+		},
+		"autodesk-platform-services/aps-simple-viewer-dotnet": {
+			"name": "aps-simple-viewer-dotnet",
+			"fullName": "autodesk-platform-services/aps-simple-viewer-dotnet",
+			"url": "https://github.com/autodesk-platform-services/aps-simple-viewer-dotnet",
+			"description": "Simple Viewer (.NET):Basic application built by following the Simple Viewer tutorial from https://aps.autodesk.com/tutorials.",
+			"language": "C#",
+			"stars": 27,
+			"pushedAt": "2026-10-14T08:04:47Z",
+			"fork": false,
+			"archived": false
+		}
+	}
+}
