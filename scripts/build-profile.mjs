@@ -278,16 +278,21 @@ function groupHeading(title, count, colors) {
 // A tab of the menu: the number in the accent color, then the title.
 // A button that opens another page (external) has no number, and ends with an arrow, like the link chips.
 function navTab(number, title, external = false) {
+	// The capitals are 12 px from the top and the bottom of the 32 px tab (baseline 20, cap height 8),
+	// so the sides are 12 px too. The text is one centered line, so that the space at the left and the
+	// right is the same, also where the width estimate of the font is not exact.
+	// The small letter spacing lets the full menu row fit on one line in the README column (about 845 px).
 	const size = 11;
-	const spacing = 1.2;
-	const numberWidth = number ? textWidth(number, size, mono, spacing) : -8;
-	const titleWidth = textWidth(title, size, mono, spacing);
-	const arrowWidth = external ? 16 : 0;
-	const width = Math.round(14 + numberWidth + 8 + titleWidth + arrowWidth + 14);
-	let body = `<rect x="0.5" y="0.5" width="${width - 1}" height="31" rx="4" fill="${dark.bg}" stroke="${dark.line}"/>`
-		+ (number ? text(14, 20, number, { size, family: mono, fill: accent, spacing }) : "")
-		+ text(14 + numberWidth + 8, 20, title, { size, family: mono, fill: dark.text, spacing, upper: true });
-	if (external) body += text(width - 14, 20, "↗", { size, family: mono, fill: accent, anchor: "end" });
+	const spacing = 0.8;
+	const padding = 12;
+	const gap = " ";
+	const label = [number, title.toUpperCase()].filter(Boolean).join(gap) + (external ? ` ↗` : "");
+	const width = Math.round(padding + textWidth(label, size, mono, spacing) + padding);
+	const numberPart = number ? `<tspan fill="${accent}">${escape(number)}</tspan>${gap}` : "";
+	const arrowPart = external ? ` <tspan fill="${accent}">↗</tspan>` : "";
+	const body = `<rect x="0.5" y="0.5" width="${width - 1}" height="31" rx="4" fill="${dark.bg}" stroke="${dark.line}"/>`
+		+ `<text x="${width / 2}" y="20" font-family="${mono}" font-size="${size}" fill="${dark.text}" letter-spacing="${spacing}" text-anchor="middle" xml:space="preserve">`
+		+ `${numberPart}${escape(title.toUpperCase())}${arrowPart}</text>`;
 	return svg(width, 32, body, number ? `${number} ${title}` : title);
 }
 
