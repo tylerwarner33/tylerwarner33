@@ -1,8 +1,8 @@
 {
   "user": "tylerwarner33",
   "name": "Tyler Warner",
-  "role": "Software developer / Autodesk ecosystem",
-  "tagline": "I write software for manufacturing: Autodesk Inventor, Vault, and Platform Services, with AI in the loop.",
+  "role": "AI Engineer / Autodesk Ecosystem",
+  "tagline": "I build AI tools and automation connected to Autodesk Inventor, Vault, and Platform Services.",
   "site": "https://tylerwarner.dev/",
   "links": [
     { "label": "Blog", "url": "https://tylerwarner.dev/posts" }
@@ -11,7 +11,7 @@
     {
       "id": "ai",
       "title": "AI",
-      "text": "AI agents, MCP servers, and skills that operate CAD and PDM systems safely.",
+      "text": "AI agents, MCP servers, and skills that operate CAD, PDM, and PLM systems safely.",
       "groups": [
         {
           "title": "MCP servers",
