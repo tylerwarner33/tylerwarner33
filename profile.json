@@ -4,7 +4,7 @@
   "role": "Software developer / Autodesk ecosystem",
   "tagline": "I write software for manufacturing: Autodesk Inventor, Vault, and Platform Services, with AI in the loop.",
   "links": [
-    { "label": "Read the blog", "url": "https://tylerwarner.dev/posts", "solid": true },
+    { "label": "Read the blog", "url": "https://tylerwarner.dev/posts" },
     { "label": "tylerwarner.dev", "url": "https://tylerwarner.dev/" }
   ],
   "sections": [
