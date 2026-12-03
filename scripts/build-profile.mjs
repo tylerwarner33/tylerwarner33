@@ -11,6 +11,7 @@
 // The colors and the fonts are the design system of tylerwarner.dev (Web/styles/site.css).
 // The script uses no package: Node 20 or later only.
 
+import { createHash } from "node:crypto";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -456,7 +457,15 @@ async function main() {
 
 	// No build date in the README: the daily run then makes a commit only when the data changes.
 	lines.push("");
-	write("README.md", lines.join("\n"));
+	// Each image URL ends with a hash of the image (ex. ai.svg?v=3f9c2a1b). GitHub serves README images
+	// through its image cache, which keeps an image by its URL. A new hash makes a new URL, so a changed
+	// image shows at once, and an image that did not change keeps its URL and its cache.
+	const readme = lines.join("\n").replace(/(src|srcset)="(assets\/[^"?]+\.svg)"/g, (match, attribute, path) => {
+		const content = files.get(path);
+		if (content === undefined) throw new Error(`README.md names ${path}, but the build did not write it.`);
+		return `${attribute}="${path}?v=${createHash("sha256").update(content).digest("hex").slice(0, 8)}"`;
+	});
+	write("README.md", readme);
 
 	// Remove the old images, so that a repository taken out of profile.json leaves no file.
 	await rm(join(root, "assets"), { recursive: true, force: true });
