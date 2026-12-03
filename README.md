@@ -3,11 +3,7 @@
 <a href="https://tylerwarner.dev/"><img src="assets/banner.svg" alt="Tyler Warner - Software developer / Autodesk ecosystem" width="100%"></a>
 
 <p>
-<a href="https://tylerwarner.dev/"><img src="assets/buttons/tylerwarner-dev.svg" alt="tylerwarner.dev" height="40"></a>
-<a href="https://tylerwarner.dev/posts"><img src="assets/buttons/blog.svg" alt="Blog" height="40"></a>
-</p>
-
-<p>
+<a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg" alt="Blog" height="32"></a>
 <a href="#ai"><img src="assets/nav/ai.svg" alt="01 AI" height="32"></a>
 <a href="#inventor"><img src="assets/nav/inventor.svg" alt="02 Autodesk Inventor" height="32"></a>
 <a href="#vault"><img src="assets/nav/vault.svg" alt="03 Autodesk Vault" height="32"></a>
@@ -33,13 +29,6 @@
 <p>
 <a href="https://github.com/tylerwarner33/autodesk-agent-skills"><img src="assets/cards/autodesk-agent-skills.svg" alt="autodesk-agent-skills: Agent skills marketplace for Autodesk development." width="49%"></a>
 <a href="https://github.com/tylerwarner33/agent-skills"><img src="assets/cards/agent-skills.svg" alt="agent-skills: Skills for AI coding agents." width="49%"></a>
-</p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-tools-and-sdks-dark.svg"><img src="assets/sections/ai-tools-and-sdks-light.svg" alt="Tools and SDKs" width="100%"></picture>
-
-<p>
-<a href="https://github.com/tylerwarner33/claude-usage"><img src="assets/cards/claude-usage.svg" alt="claude-usage: A local dashboard and CLI that show Claude Code token usage and estimated API cost, by model, day, project, and session." width="49%"></a>
-<a href="https://github.com/tylerwarner33/typesafe-sdk-csharp"><img src="assets/cards/typesafe-sdk-csharp.svg" alt="typesafe-sdk-csharp: An unofficial C# client for the TypeSafe API, a fast decision model for agent loops." width="49%"></a>
 </p>
 
 <a name="inventor"></a>
