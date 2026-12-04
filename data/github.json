@@ -1,6 +1,17 @@
 {
 	"repos": [
 		{
+			"name": "autodesk-vault-api",
+			"fullName": "tylerwarner33/autodesk-vault-api",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-api",
+			"description": "Multi-version NuGet packages for the Autodesk Vault API reference assemblies.",
+			"language": "PowerShell",
+			"stars": 0,
+			"pushedAt": "2026-12-04T12:35:35Z",
+			"fork": false,
+			"archived": false
+		},
+		{
 			"name": "autodesk-university-2026-MFG1493",
 			"fullName": "tylerwarner33/autodesk-university-2026-MFG1493",
 			"url": "https://github.com/tylerwarner33/autodesk-university-2026-MFG1493",
