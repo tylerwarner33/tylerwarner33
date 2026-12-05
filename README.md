@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=8d018f97" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=039cc123" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -68,7 +68,7 @@
 
 <p>
 <a href="https://github.com/tylerwarner33/autodesk-vault-api"><img src="assets/cards/autodesk-vault-api.svg?v=618fe557" alt="autodesk-vault-api: Multi-version NuGet packages for the Autodesk Vault API reference assemblies." width="49%"></a>
-<a href="https://github.com/tylerwarner33/autodesk-vault-data-openapi"><img src="assets/cards/autodesk-vault-data-openapi.svg?v=067e2c41" alt="autodesk-vault-data-openapi: OpenAPI Specification (OAS) for Autodesk Vault Data API." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-vault-data-openapi"><img src="assets/cards/autodesk-vault-data-openapi.svg?v=6b23beef" alt="autodesk-vault-data-openapi: OpenAPI Specification (OAS) for Autodesk Vault Data API." width="49%"></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-dependency-isolation-dark.svg?v=cff74b87"><img src="assets/sections/vault-dependency-isolation-light.svg?v=c5d454d8" alt="Dependency isolation" width="100%"></picture>
