@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=8d018f97" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=87dc4319" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -21,7 +21,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-mcp-servers-dark.svg?v=8f9a90cc"><img src="assets/sections/ai-mcp-servers-light.svg?v=1145d05a" alt="MCP servers" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-inventor-mcp"><img src="assets/cards/autodesk-inventor-mcp.svg?v=4e8693db" alt="autodesk-inventor-mcp: Stdio MCP server implementation for Autodesk Inventor API." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-inventor-mcp"><img src="assets/cards/autodesk-inventor-mcp.svg?v=1c7994cc" alt="autodesk-inventor-mcp: Stdio MCP server implementation for Autodesk Inventor API." width="49%"></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-agent-skills-dark.svg?v=0c80d51e"><img src="assets/sections/ai-agent-skills-light.svg?v=cef73fb5" alt="Agent skills" width="100%"></picture>
