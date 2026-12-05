@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=63db7041" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=8d018f97" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -21,7 +21,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-mcp-servers-dark.svg?v=8f9a90cc"><img src="assets/sections/ai-mcp-servers-light.svg?v=1145d05a" alt="MCP servers" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-inventor-mcp"><img src="assets/cards/autodesk-inventor-mcp.svg?v=1c7994cc" alt="autodesk-inventor-mcp: Stdio MCP server implementation for Autodesk Inventor API." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-inventor-mcp"><img src="assets/cards/autodesk-inventor-mcp.svg?v=4e8693db" alt="autodesk-inventor-mcp: Stdio MCP server implementation for Autodesk Inventor API." width="49%"></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-agent-skills-dark.svg?v=0c80d51e"><img src="assets/sections/ai-agent-skills-light.svg?v=cef73fb5" alt="Agent skills" width="100%"></picture>
@@ -63,6 +63,12 @@
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-dark.svg?v=6b98086c"><img src="assets/sections/vault-light.svg?v=6962c520" alt="03 Autodesk Vault" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-add-in-development-dark.svg?v=bf59eb7d"><img src="assets/sections/vault-add-in-development-light.svg?v=28e764c5" alt="Add-in development" width="100%"></picture>
+
+<p>
+<a href="https://github.com/tylerwarner33/autodesk-vault-api"><img src="assets/cards/autodesk-vault-api.svg?v=618fe557" alt="autodesk-vault-api: Multi-version NuGet packages for the Autodesk Vault API reference assemblies." width="49%"></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-vault-data-api-dark.svg?v=d8db5fa1"><img src="assets/sections/vault-vault-data-api-light.svg?v=db5402c8" alt="Vault Data API" width="100%"></picture>
 
