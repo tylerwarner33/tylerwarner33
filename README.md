@@ -64,10 +64,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-dark.svg?v=6b98086c"><img src="assets/sections/vault-light.svg?v=6962c520" alt="03 Autodesk Vault" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-vault-data-api-dark.svg?v=d8db5fa1"><img src="assets/sections/vault-vault-data-api-light.svg?v=db5402c8" alt="Vault Data API" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-vault-apis-dark.svg?v=58ffc1ca"><img src="assets/sections/vault-vault-apis-light.svg?v=c2c6ac4f" alt="Vault APIs" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-vault-data-openapi"><img src="assets/cards/autodesk-vault-data-openapi.svg?v=2d41d2ee" alt="autodesk-vault-data-openapi: OpenAPI Specification (OAS) for Autodesk Vault Data API." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-vault-api"><img src="assets/cards/autodesk-vault-api.svg?v=618fe557" alt="autodesk-vault-api: Multi-version NuGet packages for the Autodesk Vault API reference assemblies." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-vault-data-openapi"><img src="assets/cards/autodesk-vault-data-openapi.svg?v=067e2c41" alt="autodesk-vault-data-openapi: OpenAPI Specification (OAS) for Autodesk Vault Data API." width="49%"></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-dependency-isolation-dark.svg?v=cff74b87"><img src="assets/sections/vault-dependency-isolation-light.svg?v=c5d454d8" alt="Dependency isolation" width="100%"></picture>

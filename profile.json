@@ -57,8 +57,9 @@
       "text": "Vault add-ins and the cloud Vault Data API on Autodesk Platform Services.",
       "groups": [
         {
-          "title": "Vault Data API",
+          "title": "Vault APIs",
           "repos": [
+            { "name": "autodesk-vault-api" },
             { "name": "autodesk-vault-data-openapi", "tags": ["APS"] }
           ]
         },
