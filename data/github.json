@@ -1,24 +1,13 @@
 {
 	"repos": [
 		{
-			"name": "autodesk-inventor-mcp",
-			"fullName": "tylerwarner33/autodesk-inventor-mcp",
-			"url": "https://github.com/tylerwarner33/autodesk-inventor-mcp",
-			"description": "Stdio MCP server implementation for Autodesk Inventor API.",
-			"language": "C#",
-			"stars": 3,
-			"pushedAt": "2026-12-05T13:35:50Z",
-			"fork": false,
-			"archived": false
-		},
-		{
 			"name": "autodesk-vault-api",
 			"fullName": "tylerwarner33/autodesk-vault-api",
 			"url": "https://github.com/tylerwarner33/autodesk-vault-api",
 			"description": "Multi-version NuGet packages for the Autodesk Vault API reference assemblies.",
 			"language": "PowerShell",
 			"stars": 0,
-			"pushedAt": "2026-12-05T13:32:14Z",
+			"pushedAt": "2026-12-06T12:37:38Z",
 			"fork": false,
 			"archived": false
 		},
@@ -29,7 +18,18 @@
 			"description": "Multi-version NuGet packages for the Autodesk Inventor and iLogic API reference assemblies.",
 			"language": "PowerShell",
 			"stars": 1,
-			"pushedAt": "2026-12-05T13:00:46Z",
+			"pushedAt": "2026-12-06T12:27:37Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-mcp",
+			"fullName": "tylerwarner33/autodesk-inventor-mcp",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-mcp",
+			"description": "Stdio MCP server implementation for Autodesk Inventor API.",
+			"language": "C#",
+			"stars": 3,
+			"pushedAt": "2026-12-05T13:35:50Z",
 			"fork": false,
 			"archived": false
 		},
