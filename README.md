@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=26f826c6" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=fa577869" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -45,7 +45,7 @@
 <a href="https://github.com/tylerwarner33/autodesk-inventor-templates"><img src="assets/cards/autodesk-inventor-templates.svg?v=2afae009" alt="autodesk-inventor-templates: Multi-version Autodesk Inventor add-in Visual Studio project templates." width="49%"></a>
 </p>
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-inventor-addin-manager"><img src="assets/cards/autodesk-inventor-addin-manager.svg?v=c495b566" alt="autodesk-inventor-addin-manager: Unofficial Autodesk Inventor add-in manager used for developing add-ins without restarting Inventor." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-inventor-addin-manager"><img src="assets/cards/autodesk-inventor-addin-manager.svg?v=8f4038eb" alt="autodesk-inventor-addin-manager: Unofficial Autodesk Inventor add-in manager used for developing add-ins without restarting Inventor." width="49%"></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/inventor-dependency-isolation-dark.svg?v=cff74b87"><img src="assets/sections/inventor-dependency-isolation-light.svg?v=c5d454d8" alt="Dependency isolation" width="100%"></picture>

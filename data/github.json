@@ -1,6 +1,17 @@
 {
 	"repos": [
 		{
+			"name": "autodesk-inventor-addin-manager",
+			"fullName": "tylerwarner33/autodesk-inventor-addin-manager",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-addin-manager",
+			"description": "Unofficial Autodesk Inventor add-in manager used for developing add-ins without restarting Inventor.",
+			"language": "C#",
+			"stars": 1,
+			"pushedAt": "2026-12-07T02:27:35Z",
+			"fork": false,
+			"archived": false
+		},
+		{
 			"name": "autodesk-vault-api",
 			"fullName": "tylerwarner33/autodesk-vault-api",
 			"url": "https://github.com/tylerwarner33/autodesk-vault-api",
@@ -107,17 +118,6 @@
 			"language": "PowerShell",
 			"stars": 1,
 			"pushedAt": "2026-11-24T14:51:24Z",
-			"fork": false,
-			"archived": false
-		},
-		{
-			"name": "autodesk-inventor-addin-manager",
-			"fullName": "tylerwarner33/autodesk-inventor-addin-manager",
-			"url": "https://github.com/tylerwarner33/autodesk-inventor-addin-manager",
-			"description": "Unofficial Autodesk Inventor add-in manager used for developing add-ins without restarting Inventor.",
-			"language": "C#",
-			"stars": 1,
-			"pushedAt": "2026-11-23T15:25:40Z",
 			"fork": false,
 			"archived": false
 		},
@@ -624,7 +624,7 @@
 			"description": "Forge Core .NET SDK: Provides shared .NET features used by other SDKs",
 			"language": "C#",
 			"stars": 14,
-			"pushedAt": "2026-07-20T04:55:56Z",
+			"pushedAt": "2026-12-07T11:25:57Z",
 			"fork": false,
 			"archived": false
 		},
