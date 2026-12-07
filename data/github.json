@@ -104,7 +104,7 @@
 			"fullName": "tylerwarner33/autodesk-inventor-templates",
 			"url": "https://github.com/tylerwarner33/autodesk-inventor-templates",
 			"description": "Multi-version Autodesk Inventor add-in Visual Studio project templates.",
-			"language": "Visual Basic .NET",
+			"language": "C# VB.NET",
 			"stars": 4,
 			"pushedAt": "2026-11-25T21:26:26Z",
 			"fork": false,
