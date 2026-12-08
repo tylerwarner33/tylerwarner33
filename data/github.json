@@ -1,6 +1,17 @@
 {
 	"repos": [
 		{
+			"name": "autodesk-vault-data-openapi",
+			"fullName": "tylerwarner33/autodesk-vault-data-openapi",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-data-openapi",
+			"description": "OpenAPI Specification (OAS) for Autodesk Vault Data API.",
+			"language": "",
+			"stars": 4,
+			"pushedAt": "2026-12-08T16:13:24Z",
+			"fork": false,
+			"archived": false
+		},
+		{
 			"name": "autodesk-inventor-addin-manager",
 			"fullName": "tylerwarner33/autodesk-inventor-addin-manager",
 			"url": "https://github.com/tylerwarner33/autodesk-inventor-addin-manager",
@@ -17,7 +28,7 @@
 			"url": "https://github.com/tylerwarner33/autodesk-vault-api",
 			"description": "Multi-version NuGet packages for the Autodesk Vault API reference assemblies.",
 			"language": "PowerShell",
-			"stars": 0,
+			"stars": 1,
 			"pushedAt": "2026-12-06T12:37:38Z",
 			"fork": false,
 			"archived": false
@@ -41,17 +52,6 @@
 			"language": "C#",
 			"stars": 3,
 			"pushedAt": "2026-12-05T13:35:50Z",
-			"fork": false,
-			"archived": false
-		},
-		{
-			"name": "autodesk-vault-data-openapi",
-			"fullName": "tylerwarner33/autodesk-vault-data-openapi",
-			"url": "https://github.com/tylerwarner33/autodesk-vault-data-openapi",
-			"description": "OpenAPI Specification (OAS) for Autodesk Vault Data API.",
-			"language": "",
-			"stars": 4,
-			"pushedAt": "2026-12-05T12:00:29Z",
 			"fork": false,
 			"archived": false
 		},
@@ -104,7 +104,7 @@
 			"fullName": "tylerwarner33/autodesk-inventor-templates",
 			"url": "https://github.com/tylerwarner33/autodesk-inventor-templates",
 			"description": "Multi-version Autodesk Inventor add-in Visual Studio project templates.",
-			"language": "C# VB.NET",
+			"language": "Visual Basic .NET",
 			"stars": 4,
 			"pushedAt": "2026-11-25T21:26:26Z",
 			"fork": false,
@@ -624,7 +624,7 @@
 			"description": "Forge Core .NET SDK: Provides shared .NET features used by other SDKs",
 			"language": "C#",
 			"stars": 14,
-			"pushedAt": "2026-12-07T11:25:57Z",
+			"pushedAt": "2026-12-08T04:23:07Z",
 			"fork": false,
 			"archived": false
 		},

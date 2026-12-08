@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=fa577869" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=def0ccb4" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -67,7 +67,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/vault-vault-apis-dark.svg?v=58ffc1ca"><img src="assets/sections/vault-vault-apis-light.svg?v=c2c6ac4f" alt="Vault APIs" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-vault-api"><img src="assets/cards/autodesk-vault-api.svg?v=618fe557" alt="autodesk-vault-api: Multi-version NuGet packages for the Autodesk Vault API reference assemblies." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-vault-api"><img src="assets/cards/autodesk-vault-api.svg?v=00405383" alt="autodesk-vault-api: Multi-version NuGet packages for the Autodesk Vault API reference assemblies." width="49%"></a>
 <a href="https://github.com/tylerwarner33/autodesk-vault-data-openapi"><img src="assets/cards/autodesk-vault-data-openapi.svg?v=6b23beef" alt="autodesk-vault-data-openapi: OpenAPI Specification (OAS) for Autodesk Vault Data API." width="49%"></a>
 </p>
 
