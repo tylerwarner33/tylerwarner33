@@ -1,13 +1,13 @@
 {
 	"repos": [
 		{
-			"name": "autodesk-inventor-api",
-			"fullName": "tylerwarner33/autodesk-inventor-api",
-			"url": "https://github.com/tylerwarner33/autodesk-inventor-api",
-			"description": "Multi-version NuGet packages for the Autodesk Inventor and iLogic API reference assemblies.",
+			"name": "autodesk-vault-mcp",
+			"fullName": "tylerwarner33/autodesk-vault-mcp",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-mcp",
+			"description": "Stdio MCP server implementation for Autodesk Vault API.",
 			"language": "PowerShell",
-			"stars": 1,
-			"pushedAt": "2026-12-13T13:06:44Z",
+			"stars": 0,
+			"pushedAt": "2026-12-14T21:40:24Z",
 			"fork": false,
 			"archived": false
 		},
@@ -18,18 +18,7 @@
 			"description": "Multi-version NuGet packages for the Autodesk Vault API reference assemblies.",
 			"language": "PowerShell",
 			"stars": 1,
-			"pushedAt": "2026-12-13T13:06:41Z",
-			"fork": false,
-			"archived": false
-		},
-		{
-			"name": "autodesk-vault-data-openapi",
-			"fullName": "tylerwarner33/autodesk-vault-data-openapi",
-			"url": "https://github.com/tylerwarner33/autodesk-vault-data-openapi",
-			"description": "OpenAPI Specification (OAS) for Autodesk Vault Data API.",
-			"language": "",
-			"stars": 4,
-			"pushedAt": "2026-12-13T13:06:37Z",
+			"pushedAt": "2026-12-14T15:50:33Z",
 			"fork": false,
 			"archived": false
 		},
@@ -40,7 +29,29 @@
 			"description": "Stdio MCP server implementation for Autodesk Inventor API.",
 			"language": "C#",
 			"stars": 3,
-			"pushedAt": "2026-12-11T17:36:44Z",
+			"pushedAt": "2026-12-14T15:50:03Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-inventor-api",
+			"fullName": "tylerwarner33/autodesk-inventor-api",
+			"url": "https://github.com/tylerwarner33/autodesk-inventor-api",
+			"description": "Multi-version NuGet packages for the Autodesk Inventor and iLogic API reference assemblies.",
+			"language": "PowerShell",
+			"stars": 1,
+			"pushedAt": "2026-12-14T15:48:10Z",
+			"fork": false,
+			"archived": false
+		},
+		{
+			"name": "autodesk-vault-data-openapi",
+			"fullName": "tylerwarner33/autodesk-vault-data-openapi",
+			"url": "https://github.com/tylerwarner33/autodesk-vault-data-openapi",
+			"description": "OpenAPI Specification (OAS) for Autodesk Vault Data API.",
+			"language": "",
+			"stars": 4,
+			"pushedAt": "2026-12-14T15:05:57Z",
 			"fork": false,
 			"archived": false
 		},
