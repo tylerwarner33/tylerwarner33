@@ -16,14 +16,14 @@
         {
           "title": "MCP servers",
           "repos": [
-            { "name": "autodesk-inventor-mcp", "tags": ["Inventor"] }
+            { "name": "autodesk-inventor-mcp", "tags": ["Inventor"] },
+            { "name": "autodesk-vault-mcp", "tags": ["Vault"] }
           ]
         },
         {
           "title": "Agent skills",
           "repos": [
-            { "name": "autodesk-agent-skills", "tags": ["Inventor", "APS"] },
-            { "name": "agent-skills" }
+            { "name": "autodesk-agent-skills", "tags": ["Inventor", "APS"] }
           ]
         }
       ]
