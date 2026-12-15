@@ -78,7 +78,7 @@
 <a href="https://github.com/tylerwarner33/autodesk-vault-assembly-load-context-fody"><img src="assets/cards/autodesk-vault-assembly-load-context-fody.svg?v=1cb834d4" alt="autodesk-vault-assembly-load-context-fody: Sample add-in that uses the Isolator.Fody NuGet package to isolate its AssemblyLoadContext from the assemblies of Vault." width="49%"></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/vault-also-dark.svg?v=ca57d462"><img src="assets/links/vault-also-light.svg?v=be235fbb" alt="Also in this area" height="24"></picture> <a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/links/repo-autodesk-university-2026-MFG1493.svg?v=9e6ce8b9" alt="autodesk-university-2026-MFG1493" height="24"></a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/vault-also-dark.svg?v=ca57d462"><img src="assets/links/vault-also-light.svg?v=be235fbb" alt="Also in this area" height="24"></picture> <a href="https://github.com/tylerwarner33/autodesk-vault-mcp"><img src="assets/links/repo-autodesk-vault-mcp.svg?v=aca04c2b" alt="autodesk-vault-mcp" height="24"></a> <a href="https://github.com/tylerwarner33/autodesk-agent-skills"><img src="assets/links/repo-autodesk-agent-skills.svg?v=2d307e96" alt="autodesk-agent-skills" height="24"></a> <a href="https://github.com/tylerwarner33/autodesk-university-2026-MFG1493"><img src="assets/links/repo-autodesk-university-2026-MFG1493.svg?v=9e6ce8b9" alt="autodesk-university-2026-MFG1493" height="24"></a></p>
 
 <a name="open-source"></a>
 
