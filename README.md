@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=5668ffb5" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=e7410fa0" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
@@ -100,7 +100,7 @@
 <a href="https://github.com/autodesk-platform-services/aps-hubs-browser-dotnet/pulls?q=is%3Apr+author%3Atylerwarner33"><img src="assets/cards/upstream-autodesk-platform-services-aps-hubs-browser-dotnet.svg?v=6f890719" alt="autodesk-platform-services/aps-hubs-browser-dotnet: 1 merged pull requests" width="49%"></a>
 </p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/open-source-label-dark.svg?v=1c806100"><img src="assets/links/open-source-label-light.svg?v=4b9566d9" alt="30 merged across 8 projects" height="24"></picture> <a href="https://github.com/pulls?q=is%3Apr%20author%3Atylerwarner33%20-user%3Atylerwarner33"><img src="assets/links/all-pull-requests.svg?v=938c763a" alt="All pull requests" height="24"></a></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/open-source-label-dark.svg?v=51b3b90f"><img src="assets/links/open-source-label-light.svg?v=98dd24d3" alt="30 merged across 7 projects" height="24"></picture> <a href="https://github.com/pulls?q=is%3Apr%20author%3Atylerwarner33%20-user%3Atylerwarner33"><img src="assets/links/all-pull-requests.svg?v=938c763a" alt="All pull requests" height="24"></a></p>
 
 <a name="speaking"></a>
 
