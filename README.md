@@ -28,7 +28,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/ai-agent-skills-dark.svg?v=a3cca8a4"><img src="assets/sections/ai-agent-skills-light.svg?v=1fff019f" alt="Agent skills" width="100%"></picture>
 
 <p>
-<a href="https://github.com/tylerwarner33/autodesk-agent-skills"><img src="assets/cards/autodesk-agent-skills.svg?v=523055a5" alt="autodesk-agent-skills: Agent skills marketplace for Autodesk development." width="49%"></a>
+<a href="https://github.com/tylerwarner33/autodesk-agent-skills"><img src="assets/cards/autodesk-agent-skills.svg?v=a76fa454" alt="autodesk-agent-skills: Agent skills marketplace for Autodesk development." width="49%"></a>
 </p>
 
 <a name="inventor"></a>

@@ -23,7 +23,7 @@
         {
           "title": "Agent skills",
           "repos": [
-            { "name": "autodesk-agent-skills", "tags": ["Inventor", "APS"] }
+            { "name": "autodesk-agent-skills", "tags": ["Inventor", "Vault", "APS"] }
           ]
         }
       ]
