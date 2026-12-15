@@ -194,7 +194,8 @@ function card(spec, cardHeight) {
 	lines.forEach((line, index) => { body += text(cardPadding, cardLayout.descriptionBaseline + index * cardLayout.descriptionLineHeight, line, { size: 13, fill: dark.muted }); });
 
 	// The tags end at the right edge, in their order. A tag that would touch the header text is left out.
-	const headerEnd = cardHeaderX + textWidth(label + metaText, 10, mono, 1.2) + 10;
+	// SVG shows a run of spaces as one space, so the width is for one space also.
+	const headerEnd = cardHeaderX + textWidth((label + metaText).replace(/\s+/g, " "), 10, mono, 1.2) + 10;
 	const fitting = [];
 	let total = 0;
 	for (const item of chips) {
