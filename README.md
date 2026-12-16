@@ -1,6 +1,6 @@
 <!-- This file is made by scripts/build-profile.mjs from profile.json. Do not edit it by hand. -->
 
-<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=e7410fa0" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
+<a href="https://tylerwarner.dev/"><img src="assets/banner.svg?v=48de8bf8" alt="Tyler Warner - AI Engineer / Autodesk Ecosystem" width="100%"></a>
 
 <p>
 <a href="https://tylerwarner.dev/posts"><img src="assets/nav/link-blog.svg?v=2b18f536" alt="Blog" height="32"></a>
