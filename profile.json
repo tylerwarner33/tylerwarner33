@@ -16,8 +16,7 @@
         {
           "title": "MCP servers",
           "repos": [
-            { "name": "autodesk-inventor-mcp", "tags": ["Inventor"] },
-            { "name": "autodesk-vault-mcp", "tags": ["Vault"] }
+            { "name": "autodesk-inventor-mcp", "tags": ["Inventor"] }
           ]
         },
         {
@@ -71,7 +70,7 @@
           ]
         }
       ],
-      "also": ["autodesk-vault-mcp", "autodesk-agent-skills", "autodesk-university-2026-MFG1493"]
+      "also": ["autodesk-agent-skills", "autodesk-university-2026-MFG1493"]
     },
     {
       "id": "speaking",
